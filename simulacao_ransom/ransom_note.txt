@@ -1,0 +1,7 @@
+*** AVISO DE SIMULAÇÃO (EDUCACIONAL) ***
+
+Arquivos da pasta /home/raphasou/test_ransom foram marcados com o sufixo .SIMULADO_LOCKED.
+Isto é uma simulação não-destrutiva. Para recuperar, restaure a pasta de backup:
+/home/raphasou/test_ransom_backup
+
+Esta nota faz parte de um exercício educacional.
