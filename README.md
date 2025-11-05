@@ -16,3 +16,4 @@
 4. Rodar simulação do keylogger (com consentimento): `~/entendendo-malware/simulacao_keylogger/simular_keylogger.sh`
 5. Coletar logs e evidências em `~/entendendo-malware/evidence`.
 
+# Desafio-Ransomware-Keylogger
